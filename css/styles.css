@@ -1,0 +1,35 @@
+:root {
+    --fm-primary: #0d6efd;
+    --fm-dark: #0b0d12;
+}
+
+body {
+    background-color: #fff;
+    color: #212529;
+}
+
+.hero {
+    min-height: 60vh;
+    background: 
+        linear-gradient(135deg, #0b0d12 0%, #1f2430 60%, #0b0d12 100%),
+        url('https://images.unsplash.com/photo-1517832207067-4db24a2ae47c?q=80&w=1600&auto=format&fit=crop') 
+        center/cover no-repeat;
+    background-blend-mode: overlay;
+}
+
+.hero .btn {
+    padding: .75rem 1.5rem;
+}
+
+footer {
+    border-top: 1px solid rgba(255, 255, 255, .08);
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.navbar-brand {
+    font-weight: 700;
+}
